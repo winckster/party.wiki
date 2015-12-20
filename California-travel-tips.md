@@ -1,5 +1,7 @@
 ## Things to do in the Wild West
 
+[Wikivoyage](https://en.wikivoyage.org/wiki/California) has a decent overview of things to see & do in California. Here are some additional tips:
+
 ### San Francisco
 Some of our local favorites:
 - The Mission neighborhood, especially [Valencia Street between 16th and 24th street](https://goo.gl/maps/GRin8eS2Sjo).
