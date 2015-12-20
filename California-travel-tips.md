@@ -1,6 +1,6 @@
 ## Things to do in the Wild West
 
-[Wikivoyage](https://en.wikivoyage.org/wiki/California) has a decent overview of things to see & do in California. Here are some additional tips:
+[Wikivoyage](https://en.wikivoyage.org/wiki/California) has a decent overview of things to see & do in California and [the Bay area](https://en.wikivoyage.org/wiki/Bay_Area_(California)). Here are some additional tips:
 
 ### San Francisco
 Some of our local favorites:
