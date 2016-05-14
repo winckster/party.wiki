@@ -1,3 +1,11 @@
+## Organizational
+
+### Prepaid SIM cards
+
+A relatively cheap prepaid provider using the ATT network, with data flat options is [h2owireless](https://www.h2owirelessnow.com/mainControl.php?page=index). Cards can be bought [at any 7-eleven or Best Buy in the city](http://www.mystore411.com/store/list_city/2427/California/San+Francisco/H2O-Wireless-store-locations). These start at $10 with some data included, but can be topped up online (~$35/month for a data flat). Another option [with dedicated stores is MetroPCS](https://www.google.com/search?q=metropcs+san+francisco&oq=metropcs+san+francisco&aqs=chrome..69i57.4986j0j7&sourceid=chrome&ie=UTF-8#q=metropcs%20san%20francisco&rflfq=1&rlha=0&rllag=37774566,-122410083,989&tbm=lcl&tbs=lf:1,lf_ui:4&rlfi=hd:;si:).
+
+http://prepaid-data-sim-card.wikia.com/wiki/United_States has a good overview of the market, with a lot of other options.
+
 ## Things to do in the Wild West
 
 [Wikivoyage](https://en.wikivoyage.org/wiki/California) has a decent overview of things to see & do in California and [the Bay area](https://en.wikivoyage.org/wiki/Bay_Area_(California)). Here are some additional tips:
@@ -14,7 +22,9 @@ Some of our local favorites:
 See also [the wikivoyage page on the Mission](https://en.wikivoyage.org/wiki/San_Francisco/Mission).
 
 #### Accommodation
+
 - [Hostel at Fort Mason](http://www.sfhostels.org/fishermans-wharf): Reasonably-priced accommodation in a beautiful location in the middle of a park, view of the Golden Gate Bridge.
+
 
 
 ### Yosemite 
