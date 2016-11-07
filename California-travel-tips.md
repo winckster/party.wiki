@@ -2,7 +2,7 @@
 
 ### Prepaid SIM cards
 
-A relatively cheap prepaid provider using the ATT network with data flat options is [h2owireless](https://www.h2owirelessnow.com/mainControl.php?page=index). Cards can be bought [at any 7-eleven or Best Buy in the city](http://www.mystore411.com/store/list_city/2427/California/San+Francisco/H2O-Wireless-store-locations). These start at $10 with some data included, but can be topped up online (~$35/month for a data flat). Another option on the T-Mobile network [with dedicated stores](https://www.google.com/search?q=metropcs+san+francisco&oq=metropcs+san+francisco&aqs=chrome..69i57.4986j0j7&sourceid=chrome&ie=UTF-8#q=metropcs%20san%20francisco&rflfq=1&rlha=0&rllag=37774566,-122410083,989&tbm=lcl&tbs=lf:1,lf_ui:4&rlfi=hd:;si:) is MetroPCS.
+A relatively cheap prepaid provider using the ATT network with data flat options is [cricket wireless](https://www.cricketwireless.com/). Cards can be bought [at stores](https://www.cricketwireless.com/stores.html). Another option on the T-Mobile network [with dedicated stores](https://www.google.com/search?q=metropcs+san+francisco&oq=metropcs+san+francisco&aqs=chrome..69i57.4986j0j7&sourceid=chrome&ie=UTF-8#q=metropcs%20san%20francisco&rflfq=1&rlha=0&rllag=37774566,-122410083,989&tbm=lcl&tbs=lf:1,lf_ui:4&rlfi=hd:;si:) is MetroPCS. T-mobile has worse coverage outside the cities.
 
 http://prepaid-data-sim-card.wikia.com/wiki/United_States has a good overview of the market, with a lot of other options.
 
